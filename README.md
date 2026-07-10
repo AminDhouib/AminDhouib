@@ -1,14 +1,18 @@
 <details open>
   <summary> <b>About Me</b>: </summary>
 
+- Portfolio and case studies: **https://amindhou.com**
+- Book a 15-minute call: **https://app.trycaly.com/amin/15min**
+
 - Check out my best projects here: 
   - 📚 https://unotes.net
   - ▶️ https://aishorty.com
+  - 🍯 https://grabcaramel.com
   - ✅ https://nowgetitdone.com
   - #️⃣ https://usepostify.com
   - ☁️ https://useupup.com
   
-- 🧑‍💻 I have 7 years of software engineering experience, focusing primarily on web automation and development (frontend, backend, and infrastructure). I have mainly worked with startups, developing my fast-paced delivery and nature.
+- 🧑‍💻 I'm the CEO & CTO of Devino Solutions. I have 7 years of software engineering experience, focusing primarily on web automation and development (frontend, backend, and infrastructure). I have mainly worked with startups, developing my fast-paced delivery and nature.
 - 🚀 I love to optimize my life to the fullest, be in the best health, and be incredibly productive. I love to push people to become their best by making motivational content:  
 
   <table>
@@ -82,6 +86,7 @@
 
   <summary> <b>Connect With Me</b>: </summary>
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-amindhou.com-44C394?style=for-the-badge&logo=safari&logoColor=white)](https://amindhou.com)
 [![Outlook](https://img.shields.io/badge/Outlook-0a7dd8?style=for-the-badge&logo=outlook&logoColor=white)](mailto:amin.dhouib@outlook.com)
 [![LinkedIn](https://img.shields.io/badge/Linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/amin-dhouib/)
 [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?style=for-the-badge&logo=Facebook&logoColor=white)](https://www.facebook.com/AminDhouib/)
